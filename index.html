@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Concesionario Oficial John Deere</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <h1>John Deere Concesionario Oficial</h1>
+        <p>Equipos, recambios y servicio técnico autorizado John Deere.</p>
+      </div>
+      <button id="cartButton" class="cart-button">Carrito (0)</button>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h2>Tractores John Deere para todos los trabajos agrícolas</h2>
+        <p>Modelos oficiales con garantía del fabricante, financiación directa y soporte de concesionario.</p>
+        <a href="#productos" class="primary-button">Ver modelos John Deere</a>
+      </div>
+      <img src="https://images.pexels.com/photos/27498468/pexels-photo-27498468.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Tractor John Deere en campo" />
+    </section>
+
+    <section id="productos" class="products-section">
+      <h2>Modelos John Deere disponibles</h2>
+      <div id="productGrid" class="product-grid"></div>
+    </section>
+
+    <section class="features">
+      <article>
+        <h3>Financiación directa John Deere</h3>
+        <p>Planes oficiales con cuotas competitivas y plazos adaptados a tu explotación.</p>
+      </article>
+      <article>
+        <h3>Servicio técnico autorizado</h3>
+        <p>Taller oficial con técnicos certificados y recambios genuinos John Deere.</p>
+      </article>
+      <article>
+        <h3>Garantía y asistencia</h3>
+        <p>Garantía de fábrica y asistencia postventa para cada tractor.</p>
+      </article>
+    </section>
+  </main>
+
+  <div id="cartModal" class="modal hidden">
+    <div class="modal-content">
+      <button id="closeCart" class="close-button">×</button>
+      <h2>Carrito de compra</h2>
+      <div id="cartItems"></div>
+      <div class="cart-summary">
+        <strong>Total:</strong>
+        <span id="cartTotal">$0</span>
+      </div>
+      <div class="cart-actions">
+        <button id="cancelPurchase" class="secondary-button">Cancelar compra</button>
+        <button id="checkoutButton" class="primary-button">Finalizar compra</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
